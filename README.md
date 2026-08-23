@@ -145,6 +145,4 @@ routes/web.php                               # Rotas web e protecao por login
 tests/                                       # Testes automatizados
 ```
 
-## Licenca
 
-Este projeto utiliza a licenca MIT.
